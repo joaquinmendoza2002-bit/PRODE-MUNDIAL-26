@@ -4,13 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
     "start": "next start",
     "lint": "next lint",
+    "postinstall": "prisma generate",
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts",
     "db:studio": "prisma studio",
-    "setup": "npm install && npx prisma generate && npx prisma db push && npm run db:seed",
+    "setup": "npm install && npx prisma db push && npm run db:seed",
     "db:reset-matches": "tsx prisma/reset-matches.ts"
   },
   "dependencies": {

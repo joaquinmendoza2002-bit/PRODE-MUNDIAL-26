@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Crown, Users } from 'lucide-react'
 import Link from 'next/link'

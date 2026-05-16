@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { Clock, Users } from 'lucide-react'
 import { requireAuth } from '@/lib/auth'
 import { prisma } from '@/lib/db'

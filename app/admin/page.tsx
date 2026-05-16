@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { notFound } from 'next/navigation'
 import { ArrowLeft, CheckCircle2, Circle, Shield, Trophy, Medal, Award, Crosshair, TrendingDown, Sparkles } from 'lucide-react'
 import Link from 'next/link'
